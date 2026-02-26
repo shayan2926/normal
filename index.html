@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Admission Query Hub</title>
+</head>
+<body data-page="home">
+  <div class="page-bg" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Northbridge University Admissions</span>
+    </div>
+    <nav class="navlinks">
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="status.html">Application Status</a>
+      <a href="query.html">Submit Query</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="hero card">
+      <p class="eyebrow">Admission Query System</p>
+      <h1>Find answers, track decisions, and contact admissions in one place.</h1>
+      <p class="lead">
+        Use this portal to quickly resolve admission questions for undergraduate and graduate programs.
+      </p>
+      <p class="small" id="todayLabel"></p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="card stat">
+        <p class="stat-label">Available Programs</p>
+        <p class="stat-value" id="statPrograms">0</p>
+      </article>
+      <article class="card stat">
+        <p class="stat-label">Avg. Query Response</p>
+        <p class="stat-value">24 hrs</p>
+      </article>
+      <article class="card stat">
+        <p class="stat-label">FAQs Indexed</p>
+        <p class="stat-value" id="statFaqs">0</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Search Help Center</p>
+          <h2>Admission FAQ Explorer</h2>
+        </div>
+      </div>
+      <label class="field">
+        <span>Search by keyword</span>
+        <input id="faqSearch" type="text" placeholder="Try: scholarship, deadlines, IELTS" />
+      </label>
+      <div class="chip-row" id="faqCategories">
+        <button class="chip active" data-category="All">All</button>
+        <button class="chip" data-category="Deadlines">Deadlines</button>
+        <button class="chip" data-category="Documents">Documents</button>
+        <button class="chip" data-category="Scholarships">Scholarships</button>
+        <button class="chip" data-category="International">International</button>
+      </div>
+      <div id="faqList" class="faq-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

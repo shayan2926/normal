@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Query | University Admission Query Hub</title>
+</head>
+<body data-page="query">
+  <header>
+    <h2>Northbridge University Admissions</h2>
+    <nav>
+      <a href="index.html">Dashboard</a> |
+      <a href="status.html">Application Status</a> |
+      <a href="query.html">Submit Query</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Raise a New Query</h1>
+      <p>Submit your question and get a ticket ID instantly.</p>
+
+      <form id="queryForm">
+        <label>
+          Full Name
+          <input id="queryName" type="text" required />
+        </label>
+        <br /><br />
+
+        <label>
+          Email
+          <input id="queryEmail" type="email" required />
+        </label>
+        <br /><br />
+
+        <label>
+          Program Interest
+          <select id="queryProgram" required>
+            <option value="">Choose a program</option>
+            <option>BSc Computer Science</option>
+            <option>BBA Business Analytics</option>
+            <option>BA Communication Design</option>
+            <option>MSc Data Science</option>
+            <option>MBA Global Management</option>
+          </select>
+        </label>
+        <br /><br />
+
+        <label>
+          Query Type
+          <select id="queryType" required>
+            <option value="">Select type</option>
+            <option>Eligibility</option>
+            <option>Documents</option>
+            <option>Scholarship</option>
+            <option>Interview</option>
+            <option>Fees & Payments</option>
+          </select>
+        </label>
+        <br /><br />
+
+        <label>
+          Your Message
+          <br />
+          <textarea id="queryMessage" rows="4" cols="40" placeholder="Write your admission question..." required></textarea>
+        </label>
+        <br /><br />
+
+        <button type="submit">Create Ticket</button>
+      </form>
+
+      <p id="queryNotice"></p>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>Recent Query Tickets</h2>
+      <label>
+        Search tickets:
+        <input id="ticketSearch" type="text" placeholder="Find by ticket ID, email, or type" />
+      </label>
+      <div id="ticketList"></div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

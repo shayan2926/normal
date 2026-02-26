@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Status | University Admission Query Hub</title>
+</head>
+<body data-page="status">
+  <div class="page-bg" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Northbridge University Admissions</span>
+    </div>
+    <nav class="navlinks">
+      <a href="index.html">Dashboard</a>
+      <a class="active" href="status.html">Application Status</a>
+      <a href="query.html">Submit Query</a>
+    </nav>
+  </header>
+
+  <main class="layout two-col">
+    <section class="card">
+      <p class="eyebrow">Track Progress</p>
+      <h1>Application Status Query</h1>
+      <p class="lead">Enter your application ID and applicant email to view current status.</p>
+      <form id="statusForm" class="stack">
+        <label class="field">
+          <span>Application ID</span>
+          <input id="applicationId" type="text" placeholder="UA2026001" required />
+        </label>
+        <label class="field">
+          <span>Applicant Email</span>
+          <input id="applicantEmail" type="email" placeholder="student@email.com" required />
+        </label>
+        <button type="submit" class="btn">Check Status</button>
+      </form>
+      <p class="small">
+        Demo IDs: <code>UA2026001</code>, <code>UA2026002</code>, <code>UA2026003</code>
+      </p>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">Result</p>
+      <div id="statusResult" class="status-result empty">
+        No record loaded yet.
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
